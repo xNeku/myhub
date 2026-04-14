@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "117826610809",
+    "project_id": "myhub-888d4",
+    "storage_bucket": "myhub-888d4.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117826610809:android:1554d97ad2a433f15416a8",
+        "android_client_info": {
+          "package_name": "com.example.myhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAsVZ-mlJLSShFvptysJPiosAJGFmDpGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
